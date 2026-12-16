@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-04",
+  "generatedAt": "2026-12-16",
   "products": [
     {
       "id": "didi",
@@ -374,5 +374,42 @@
       ]
     }
   ],
-  "reviewQueue": []
+  "reviewQueue": [
+    {
+      "id": "starbucks-news-418fd219d4",
+      "status": "pending_review",
+      "productId": "starbucks",
+      "productName": "星巴克星享俱乐部",
+      "industry": "咖啡/餐饮",
+      "title": "星巴克星享俱乐部 监控源出现新变化",
+      "summary": "星巴克中国携手亚朵集团推出联合会员 “升级好房、双人早餐、延迟退房”，会员权益再度升级 | 星巴克 门店 我的账户 菜单 更多 企业新闻 Close 门店 我的账户 菜单 ",
+      "detail": "系统在 官网/活动页 监控源检测到内容变化：星巴克中国携手亚朵集团推出联合会员 “升级好房、双人早餐、延迟退房”，会员权益再度升级 | 星巴克 门店 我的账户 菜单 更多 企业新闻 Close 门店 我的账户 菜单 ",
+      "takeaway": "该动态需要人工确认变化性质，再决定是否作为正式重点动态发布。",
+      "heatScore": 76,
+      "userScaleScore": 94,
+      "credibility": "medium",
+      "sourceType": "官网/活动页",
+      "sourceStatus": "待审核",
+      "evidenceLabel": "星享/亚朵/飞猪联名权益图",
+      "visualTone": "green",
+      "tags": [
+        "联合会员",
+        "跨场景权益",
+        "身份认同"
+      ],
+      "sources": [
+        {
+          "name": "星巴克中国会员新闻",
+          "url": "https://www.starbucks.com.cn/about/news/starbucks-yaduo-united-member/"
+        }
+      ],
+      "watchPoints": [
+        "确认是否为会员规则、权益、价格或活动变化",
+        "补充截图证据和可借鉴点"
+      ],
+      "sourceId": "starbucks-news",
+      "contentHash": "418fd219d435d9111c143768b4c787457f06e37435f3f3e0a754b2caded028ef",
+      "checkedAt": "2026-12-16T12:03:09.999Z"
+    }
+  ]
 }
